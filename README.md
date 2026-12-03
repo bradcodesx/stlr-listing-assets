@@ -1,0 +1,1 @@
+# STLR listing image assets
